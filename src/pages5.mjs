@@ -7,7 +7,7 @@ export default ({ ic, pic, C, tel, esc, arrow, shared }) => {
 
   const service = (s, i) => `<section class="h5-svc${i % 2 ? ' h5-svc-d' : ''}" id="${s.id}" data-sec><div class="h5-wrap h5-svc-g${i % 2 ? ' rev' : ''}">
 <div class="h5-svc-m"><div class="h5-svc-img">${pic(s.img, s.alt, '', false, '(min-width:1000px) 38vw, 92vw')}<span class="h5-svc-ref">${s.ref}</span></div>
-<div class="h5-docs"><h3>${ic('doc')}Hilfreiche Unterlagen</h3><ul>${s.docs.map((d) => `<li>${ic('check')}${d}</li>`).join('')}</ul></div></div>
+<div class="h5-docs"><p class="h5-docs-t">${ic('doc')}Hilfreiche Unterlagen</p><ul>${s.docs.map((d) => `<li>${ic('check')}${d}</li>`).join('')}</ul></div></div>
 <div class="h5-svc-t"><span class="h5-tag${i % 2 ? ' h5-tag-l' : ''}">${s.cat}</span><h2 class="h5-h2" data-anim="text-reveal">${s.t}</h2><p class="h5-svc-h">${s.h}</p>${s.intro.map((p) => `<p class="h5-svc-p">${p}</p>`).join('')}
 <ul class="h5-topics" data-anim="stagger-up">${s.topics.map((t) => `<li>${ic(t[0])}<h3>${t[1]}</h3><p>${t[2]}</p></li>`).join('')}</ul>
 <h3 class="h5-svc-q">Häufige Fragen</h3>${acc(s.faq)}
